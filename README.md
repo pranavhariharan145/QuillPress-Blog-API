@@ -49,17 +49,17 @@ Open **`http://127.0.0.1:8000/api/docs/`** in your browser to explore and test e
 ### 1. Interactive OpenAPI 3.0 / Swagger UI Overview
 All `v1` post endpoints and request/response schemas (`Post`, `PatchedPost`, `PaginatedPostList`) are documented and testable from `/api/docs/`:
 
-![QuillPress Blog API Swagger UI Overview](docs/images/swagger-overview.png)
+![QuillPress Blog API Swagger UI Overview](screenshot/swagger-overview.png)
 
 ### 2. Creating a Blog Post (`POST /api/v1/posts/`)
 Authenticated users can submit a JSON payload with `title`, `body`, and `status` to create a new post (`201 Created`):
 
-![Creating a Blog Post in Swagger UI](docs/images/swagger-create-post.png)
+![Creating a Blog Post in Swagger UI](screenshot/swagger-create-post.png)
 
 ### 3. Retrieving a Blog Post (`GET /api/v1/posts/{id}/`)
 Fetching `/api/v1/posts/1/` returns `200 OK` along with the auto-generated `slug`, `author_username`, and timestamps:
 
-![Retrieving a Blog Post in Swagger UI](docs/images/swagger-get-post.png)
+![Retrieving a Blog Post in Swagger UI](screenshot/swagger-get-post.png)
 
 ---
 
