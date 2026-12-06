@@ -61,6 +61,16 @@ Fetching `/api/v1/posts/1/` returns `200 OK` along with the auto-generated `slug
 
 ![Retrieving a Blog Post in Swagger UI](screenshot/swagger-get-post.png)
 
+### 4. Vanilla JS login Page:
+Integrated Simple JS login page
+
+![login](screenshot/JS_updates.png)
+
+### 5. Vanilla JS Updates Page:
+Can perform Add, Edit and remove stuf without reloading the page
+
+![Updates](screenshot/JS_updates.png)
+
 ---
 
 ## Endpoints Overview
